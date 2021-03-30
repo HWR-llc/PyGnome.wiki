@@ -1,4 +1,4 @@
-###Rasterer 
+### Rasterer 
 [concept](#conceptual-explanation)
 application (internal link)
 For contoured oil thickness (kg/m<sup>2</sup>) output as an [ASCII raster](https://desktop.arcgis.com/en/arcmap/10.3/manage-data/raster-and-images/esri-ascii-raster-format.htm) we add a Rasterer:
@@ -143,7 +143,8 @@ use super to call base class write_output method
 
 Returns nothing
  ***
-###Conceptual Explanation
+### Conceptual Explanation
+
 PyGnome generates model time steps that consist of splots. Splots are Lagrangian particles that represent the oil spill. This approach is technically sound, but most lay-people visualize an oil spill as a continuous surface. The purpose of the rasterer outputter is to provide a visual presentation of PyGnome results that matches the expected appearance (and conceptual understanding) of an oil spill. 
 
 #### Interpolation and Smoothing
